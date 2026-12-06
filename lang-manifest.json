@@ -1,0 +1,5 @@
+{
+  "application": "Vector Mint",
+  "typescript": "0.0%",
+  "note": "Application source is JavaScript and Svelte with Python API helpers."
+}
