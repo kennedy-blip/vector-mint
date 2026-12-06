@@ -10,6 +10,8 @@
     "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/core": "^6.2.1",
     "@sveltejs/adapter-static": "^3.0.8",
     "@sveltejs/adapter-vercel": "^5.5.2",
     "@sveltejs/kit": "^2.15.0",
@@ -19,6 +21,7 @@
     "vite": "^6.0.7"
   },
   "devDependencies": {
+    "@capacitor/cli": "^6.2.1",
     "svelte-check": "^4.1.4"
   }
 }
