@@ -1,0 +1,6 @@
+{
+  "appId": "com.vectormint.app",
+  "appName": "Vector Mint",
+  "webDir": "build",
+  "bundledWebRuntime": false
+}
